@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+mkdir -p "$ROOT/build/tests"
+cd "$ROOT/build/tests"
+
+qmake6 "$ROOT/tests/stagecue_tests.pro"
+make -j"$(nproc)"
+# Run offscreen and completely disconnected from audio servers so tests are guaranteed silent.
+QT_QPA_PLATFORM=offscreen PULSE_SERVER=/nonexistent PIPEWIRE_REMOTE=/nonexistent ./stagecue_tests

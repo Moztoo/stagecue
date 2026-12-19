@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=StageCue
+Comment=Live backing track player that stops automatically at the end of each track
+Comment[es]=Reproductor de pistas en vivo con detención automática al terminar cada pista
+Comment[da]=Live-afspiller til backingtracks der stopper automatisk ved slutningen af hvert spor
+Exec=stagecue %F
+Icon=stagecue
+Terminal=false
+Categories=AudioVideo;Audio;Music;Player;
+MimeType=audio/mpeg;audio/wav;audio/x-wav;audio/flac;audio/ogg;audio/mp4;audio/aac;audio/opus;
+StartupWMClass=stagecue

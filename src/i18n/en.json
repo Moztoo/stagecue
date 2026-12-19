@@ -1,0 +1,14 @@
+{
+  "%n tracks": {
+    "one": "%n track",
+    "other": "%n tracks"
+  },
+  "Added %n track(s) (%1 skipped)": {
+    "one": "Added %n track (%1 skipped)",
+    "other": "Added %n tracks (%1 skipped)"
+  },
+  "Added %n track(s) to setlist": {
+    "one": "Added %n track to setlist",
+    "other": "Added %n tracks to setlist"
+  }
+}
