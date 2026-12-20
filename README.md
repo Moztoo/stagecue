@@ -33,6 +33,19 @@ StageCue is designed for playing tracks live on stage: **every track stops autom
 | `?` | Show or hide shortcut overlay |
 | `Q` | Quit (asks confirmation if playing live) |
 
+## Requirements
+
+- `qmake6`, `make`, and a C++17 compiler (`base-devel`)
+- `qt6-base`, `qt6-declarative`, `qt6-multimedia`, `qt6-svg`, `qt6-wayland`
+- `ffmpeg` (for `ffprobe` track duration detection)
+- `xdg-desktop-portal` (for native file picker dialogs)
+
+On Arch / Omarchy:
+
+```sh
+sudo pacman -S --needed base-devel qt6-base qt6-declarative qt6-multimedia qt6-svg qt6-wayland ffmpeg xdg-desktop-portal
+```
+
 ## Build, Test & Install
 
 ```sh
@@ -46,3 +59,7 @@ You can also launch StageCue with audio files from the terminal:
 ```sh
 ./build/stagecue track1.wav track2.mp3
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
